@@ -38,7 +38,7 @@ Closing the window does not quit Terminal. It keeps running next to the clock, s
 
 ## What it can do
 
-A paired phone can open the shells on your computer and browse its files, with the same rights as your own account. Pair only phones you trust. You can remove a phone at any time in the program's window.
+A paired phone can open the shells on your computer and browse its files, and save images and files from the phone on it, with the same rights as your own account. Pair only phones you trust. You can remove a phone at any time in the program's window.
 
 ## Help
 
