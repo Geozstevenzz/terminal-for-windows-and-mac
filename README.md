@@ -1,6 +1,6 @@
-# Terminal for Windows and Mac
+# Deskshell
 
-Terminal for Windows and Mac is a phone app that runs the terminal of your own computer. This page is where you get the free computer program that the phone app talks to.
+Your PC or Mac terminal, on your phone. No SSH to set up, no open ports, no subscription. (Deskshell was called Terminal for Windows and Mac until version 1.0.) This page is where you get the free computer program that the phone app talks to.
 
 ## Download
 
@@ -10,9 +10,9 @@ On that page, under Assets, click the file for your computer:
 
 | Your computer | File |
 |---|---|
-| Windows 10 or 11 (64-bit) | `Terminal-for-Windows-and-Mac-Setup-<version>.exe` |
-| Mac with an Apple chip (M1 or later) | `Terminal-for-Windows-and-Mac-<version>-arm64.dmg` |
-| Mac with an Intel processor | `Terminal-for-Windows-and-Mac-<version>-x64.dmg` |
+| Windows 10 or 11 (64-bit) | `Deskshell-Setup-<version>.exe` |
+| Mac with an Apple chip (M1 or later) | `Deskshell-<version>-arm64.dmg` |
+| Mac with an Intel processor | `Deskshell-<version>-x64.dmg` |
 
 Not sure which Mac you have? Open the Apple menu and choose About This Mac.
 
@@ -20,9 +20,9 @@ Not sure which Mac you have? Open the Apple menu and choose About This Mac.
 
 1. Run the file you downloaded.
 2. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. The installer is not code-signed yet, so Windows warns about it.
-3. Terminal opens and walks you through the rest. It installs Tailscale if you do not have it, then shows a code for your phone to scan.
+3. Deskshell opens and walks you through the rest. It installs Tailscale if you do not have it, then shows a code for your phone to scan.
 
-Closing the window does not quit Terminal. It keeps running next to the clock, so your phone can connect. To quit, right-click its icon there and choose Quit.
+Closing the window does not quit Deskshell. It keeps running next to the clock, so your phone can connect. To quit, right-click its icon there and choose Quit.
 
 ## Install on a Mac
 
@@ -33,12 +33,20 @@ Closing the window does not quit Terminal. It keeps running next to the clock, s
 ## What you need
 
 - Windows 10 or 11 (64-bit), or a Mac with macOS 13 or later.
-- The Terminal for Windows and Mac app on your phone.
+- The Deskshell app on your phone.
 - A free Tailscale account. Your phone reaches your computer through it, so nothing you type goes through our servers. We don't run any.
 
 ## What it can do
 
 A paired phone can open the shells on your computer and browse its files, and save images and files from the phone on it, with the same rights as your own account. Pair only phones you trust. You can remove a phone at any time in the program's window.
+
+### Terminals on both screens
+
+Start a terminal on your phone and continue it in a window on your computer, or start it in Deskshell on your computer and continue it on your phone. It keeps running when you close either one. Terminals you open in other programs, such as Windows Terminal, do not appear in Deskshell.
+
+## Updating from Terminal for Windows and Mac 1.0
+
+On Windows, run the new setup file. It replaces the old program and keeps your paired phones. On a Mac, drag Deskshell to the Applications folder, quit the old app from the menu bar, move it to the Trash, then open Deskshell. Your paired phones stay.
 
 ## Help
 
